@@ -1,0 +1,13 @@
+{
+  "format": "kobrix-language-index",
+  "format_version": 1,
+  "repository": "inyogeshwar/kobrix-languages",
+  "app_version": "1.7.1",
+  "languages": [
+    { "code": "en", "name": "English", "native_name": "English", "rtl": false, "path": "languages/en/en.json" },
+    { "code": "hi", "name": "Hindi", "native_name": "हिन्दी", "rtl": false, "path": "languages/hi/hi.json" },
+    { "code": "bn", "name": "Bengali", "native_name": "বাংলা", "rtl": false, "path": "languages/bn/bn.json" },
+    { "code": "es", "name": "Spanish", "native_name": "Español", "rtl": false, "path": "languages/es/es.json" },
+    { "code": "ar", "name": "Arabic", "native_name": "العربية", "rtl": true, "path": "languages/ar/ar.json" }
+  ]
+}
