@@ -2,12 +2,20 @@
   "format": "kobrix-language-index",
   "format_version": 1,
   "repository": "inyogeshwar/kobrix-languages",
-  "app_version": "1.7.1",
+  "app_version": "1.7.5",
   "languages": [
     { "code": "en", "name": "English", "native_name": "English", "rtl": false, "path": "languages/en/en.json" },
     { "code": "hi", "name": "Hindi", "native_name": "हिन्दी", "rtl": false, "path": "languages/hi/hi.json" },
     { "code": "bn", "name": "Bengali", "native_name": "বাংলা", "rtl": false, "path": "languages/bn/bn.json" },
     { "code": "es", "name": "Spanish", "native_name": "Español", "rtl": false, "path": "languages/es/es.json" },
-    { "code": "ar", "name": "Arabic", "native_name": "العربية", "rtl": true, "path": "languages/ar/ar.json" }
+    { "code": "ar", "name": "Arabic", "native_name": "العربية", "rtl": true, "path": "languages/ar/ar.json" },
+    { "code": "fr", "name": "French", "native_name": "Français", "rtl": false, "path": "languages/fr/fr.json" },
+    { "code": "de", "name": "German", "native_name": "Deutsch", "rtl": false, "path": "languages/de/de.json" },
+    { "code": "pt-BR", "name": "Portuguese (Brazil)", "native_name": "Português", "rtl": false, "path": "languages/pt-BR/pt-BR.json" },
+    { "code": "ru", "name": "Russian", "native_name": "Русский", "rtl": false, "path": "languages/ru/ru.json" },
+    { "code": "ja", "name": "Japanese", "native_name": "日本語", "rtl": false, "path": "languages/ja/ja.json" },
+    { "code": "id", "name": "Indonesian", "native_name": "Bahasa Indonesia", "rtl": false, "path": "languages/id/id.json" },
+    { "code": "tr", "name": "Turkish", "native_name": "Türkçe", "rtl": false, "path": "languages/tr/tr.json" },
+    { "code": "fa", "name": "Persian", "native_name": "فارسی", "rtl": true, "path": "languages/fa/fa.json" }
   ]
 }
